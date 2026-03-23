@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+paramiko
+pandas
+pydantic-settings
+python-dotenv
