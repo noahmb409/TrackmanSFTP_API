@@ -1,0 +1,8 @@
+Mac:
+
+python3 -m uvicorn main:app --reload
+
+Windows:
+
+uvicorn main:app --reload
+
